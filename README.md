@@ -30,7 +30,7 @@ flask-library-api-client
 ```
 Rangkuman API Endpoints
 Aplikasi apix mengekspos beberapa endpoint berikut:
-```
+
 Endpoint,Method,Deskripsi
 /publisher,"GET, POST",Mendapatkan semua penerbit atau membuat penerbit baru
 /publisher/<id>,"GET, PUT, PATCH, DELETE",Operasi spesifik pada satu penerbit
@@ -39,4 +39,4 @@ Endpoint,Method,Deskripsi
 /book,"GET, POST",Mendapatkan semua buku atau membuat buku baru
 /book/<id>,"GET, PUT, PATCH, DELETE",Operasi spesifik pada satu buku
 /book/publisher/<id>,GET,Mendapatkan daftar buku berdasarkan ID penerbit
-```
+
