@@ -28,9 +28,15 @@ flask-library-api-client
 └── client1              # Direktori Frontend Client
     └── app.py           # Menjalankan Web Interface (Port 5001)
 ```
-
 Rangkuman API Endpoints
 Aplikasi apix mengekspos beberapa endpoint berikut:
-
-```text
-EndpointMethodDeskripsi/publisherGET, POSTMendapatkan semua penerbit atau membuat penerbit baru/publisher/<id>GET, PUT, PATCH, DELETEOperasi spesifik pada satu penerbit/authorGET, POSTMendapatkan semua penulis atau membuat penulis baru/author/<id>GET, PUT, PATCH, DELETEOperasi spesifik pada satu penulis/bookGET, POSTMendapatkan semua buku atau membuat buku baru/book/<id>GET, PUT, PATCH, DELETEOperasi spesifik pada satu buku/book/publisher/<id>GETMendapatkan daftar buku berdasarkan ID penerbit
+```
+Endpoint,Method,Deskripsi
+/publisher,"GET, POST",Mendapatkan semua penerbit atau membuat penerbit baru
+/publisher/<id>,"GET, PUT, PATCH, DELETE",Operasi spesifik pada satu penerbit
+/author,"GET, POST",Mendapatkan semua penulis atau membuat penulis baru
+/author/<id>,"GET, PUT, PATCH, DELETE",Operasi spesifik pada satu penulis
+/book,"GET, POST",Mendapatkan semua buku atau membuat buku baru
+/book/<id>,"GET, PUT, PATCH, DELETE",Operasi spesifik pada satu buku
+/book/publisher/<id>,GET,Mendapatkan daftar buku berdasarkan ID penerbit
+```
