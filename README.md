@@ -28,15 +28,36 @@ flask-library-api-client
 └── client1              # Direktori Frontend Client
     └── app.py           # Menjalankan Web Interface (Port 5001)
 ```
-Rangkuman API Endpoints
-Aplikasi apix mengekspos beberapa endpoint berikut:
 
-Endpoint,Method,Deskripsi
-/publisher,"GET, POST",Mendapatkan semua penerbit atau membuat penerbit baru
-/publisher/<id>,"GET, PUT, PATCH, DELETE",Operasi spesifik pada satu penerbit
-/author,"GET, POST",Mendapatkan semua penulis atau membuat penulis baru
-/author/<id>,"GET, PUT, PATCH, DELETE",Operasi spesifik pada satu penulis
-/book,"GET, POST",Mendapatkan semua buku atau membuat buku baru
-/book/<id>,"GET, PUT, PATCH, DELETE",Operasi spesifik pada satu buku
-/book/publisher/<id>,GET,Mendapatkan daftar buku berdasarkan ID penerbit
+## Rangkuman API Endpoints
+
+Aplikasi `apix` mengekspos beberapa endpoint berikut:
+
+* **`/publisher`**
+  * **Method:** `GET`, `POST`
+  * **Deskripsi:** Mendapatkan semua penerbit atau membuat penerbit baru.
+
+* **`/publisher/<id>`**
+  * **Method:** `GET`, `PUT`, `PATCH`, `DELETE`
+  * **Deskripsi:** Operasi spesifik pada satu penerbit.
+
+* **`/author`**
+  * **Method:** `GET`, `POST`
+  * **Deskripsi:** Mendapatkan semua penulis atau membuat penulis baru.
+
+* **`/author/<id>`**
+  * **Method:** `GET`, `PUT`, `PATCH`, `DELETE`
+  * **Deskripsi:** Operasi spesifik pada satu penulis.
+
+* **`/book`**
+  * **Method:** `GET`, `POST`
+  * **Deskripsi:** Mendapatkan semua buku atau membuat buku baru.
+
+* **`/book/<id>`**
+  * **Method:** `GET`, `PUT`, `PATCH`, `DELETE`
+  * **Deskripsi:** Operasi spesifik pada satu buku.
+
+* **`/book/publisher/<id>`**
+  * **Method:** `GET`
+  * **Deskripsi:** Mendapatkan daftar buku berdasarkan ID penerbit.
 
